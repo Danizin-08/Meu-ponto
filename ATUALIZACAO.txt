@@ -1,7 +1,6 @@
-MEU PONTO V5
-
-1. Antes de atualizar, exporte backup dos registros pelo aplicativo atual.
-2. No GitHub, substitua index.html e sw.js na raiz do repositorio pelos arquivos deste pacote. Os icones e manifest tambem estao incluidos e podem ser reenviados.
-3. Aguarde a publicacao do GitHub Pages; feche e reabra o aplicativo. Se estiver mostrando versao antiga, abra a URL no navegador e atualize. Nao limpe os dados do site.
-
-Novo: o botao central mostra o mes do inicio do periodo e continua voltando ao periodo atual; Lista/Mosaico alternam apenas a apresentacao dos mesmos registros. No mosaico, toque em um dia para editar logo abaixo da linha da semana.
+MEU PONTO V6
+Antes de atualizar, exporte um backup do banco de horas.
+Substitua os arquivos index.html e sw.js no repositorio GitHub. Os outros arquivos podem permanecer iguais.
+O modo mensal/semanal e a visualizacao Lista/Mosaico ficam salvos neste dispositivo. O mosaico e o padrao para novos usuarios.
+Campos das calculadoras iniciam vazios. O desconto usa seletor de horario hh:mm.
+Aguarde a publicacao no GitHub Pages e reabra o app. Nao limpe os dados do site.
