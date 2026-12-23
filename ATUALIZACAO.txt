@@ -1,0 +1,9 @@
+ATUALIZACAO V4 - MEU PONTO
+
+No GitHub, abra seu repositorio e substitua na raiz os arquivos index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png pelos deste ZIP.
+Nao envie somente o ZIP. Mantenha os nomes exatos.
+Aguarde a publicacao em Settings > Pages. Feche e reabra o app instalado. Se o icone antigo permanecer, remova apenas o atalho e instale novamente pelo navegador, SEM apagar os dados do site.
+Antes de atualizar, exporte um backup do banco de horas.
+
+O banco semanal e mensal compartilham os mesmos registros por data; os totais de cada periodo diferem naturalmente. O saldo para desconto considera somente o banco normal do periodo atual selecionado.
+O novo icone foi gerado com Microsoft Copilot. Visual in this file was generated with Microsoft Copilot.
