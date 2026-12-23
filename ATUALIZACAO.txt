@@ -1,5 +1,4 @@
-MEU PONTO V8 - IMPORTACAO DE PLANILHA XLSX
-Arquivo Excel esperado: aba Cabeçalho A2 com periodo DD/MM/AAAA - DD/MM/AAAA; aba Apontamentos: A dia, C entrada, D saida.
-Registros incompletos nao sao importados. Feriados e trocas existentes sao preservados. Antes de sobrescrever datas, o aplicativo pede confirmacao.
-Leitura local offline, sem envio a servidor. Requer navegador moderno com suporte a DecompressionStream deflate-raw.
-Faca backup antes de atualizar. Substitua index.html e sw.js no GitHub e aguarde a publicacao.
+MEU PONTO V9 - NOMES DE COMPETENCIA
+Banco mensal: o periodo 16/12/2026 a 15/01/2027 chama-se Janeiro; 16/01/2027 a 15/02/2027 chama-se Fevereiro. Banco semanal mantem o mes do inicio da semana.
+Nenhuma data, horario, saldo ou registro foi alterado.
+Atualize index.html e sw.js no GitHub; antes exporte um backup.
