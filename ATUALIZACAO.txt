@@ -1,6 +1,5 @@
-MEU PONTO V6
-Antes de atualizar, exporte um backup do banco de horas.
-Substitua os arquivos index.html e sw.js no repositorio GitHub. Os outros arquivos podem permanecer iguais.
-O modo mensal/semanal e a visualizacao Lista/Mosaico ficam salvos neste dispositivo. O mosaico e o padrao para novos usuarios.
-Campos das calculadoras iniciam vazios. O desconto usa seletor de horario hh:mm.
-Aguarde a publicacao no GitHub Pages e reabra o app. Nao limpe os dados do site.
+MEU PONTO V8 - IMPORTACAO DE PLANILHA XLSX
+Arquivo Excel esperado: aba Cabeçalho A2 com periodo DD/MM/AAAA - DD/MM/AAAA; aba Apontamentos: A dia, C entrada, D saida.
+Registros incompletos nao sao importados. Feriados e trocas existentes sao preservados. Antes de sobrescrever datas, o aplicativo pede confirmacao.
+Leitura local offline, sem envio a servidor. Requer navegador moderno com suporte a DecompressionStream deflate-raw.
+Faca backup antes de atualizar. Substitua index.html e sw.js no GitHub e aguarde a publicacao.
