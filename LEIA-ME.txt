@@ -1,13 +1,1 @@
-MEU PONTO - APLICATIVO INSTALAVEL (PWA)
-
-1. Publique TODOS os arquivos desta pasta juntos em uma hospedagem HTTPS.
-   Exemplo: GitHub Pages, Netlify ou hospedagem interna autorizada pela empresa.
-   O endereco publico ainda nao foi criado. Abrir index.html diretamente como arquivo nao habilita instalacao PWA.
-2. Android: abra o link no Chrome ou Edge, menu > Instalar aplicativo / Adicionar a tela inicial.
-3. iPhone: abra o link no Safari > Compartilhar > Adicionar a Tela de Inicio > Abrir como App > Adicionar.
-4. Cada colega tem dados locais separados. Apos a primeira abertura online, o app pode funcionar offline.
-5. O banco de horas usa armazenamento local do navegador/app. Apagar dados, desinstalar ou trocar de celular pode apagar registros. Use Exportar backup regularmente e Importar backup para restaurar.
-6. O armazenamento nao sincroniza entre aparelhos e pode variar entre navegador e app instalado.
-7. Nao envie dados pessoais a hospedagem: esta versao nao possui servidor nem login.
-
-Arquivos: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png.
+Atualização V10: substitua index.html e sw.js no GitHub. Faça backup dos registros antes. O tema, as calculadoras e o modo do banco ficam salvos localmente. Regra de 6h é aplicada ao saldo real; a saída regular segue meta + intervalo configurado.
