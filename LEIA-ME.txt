@@ -1,1 +1,1 @@
-Atualização V10: substitua index.html e sw.js no GitHub. Faça backup dos registros antes. O tema, as calculadoras e o modo do banco ficam salvos localmente. Regra de 6h é aplicada ao saldo real; a saída regular segue meta + intervalo configurado.
+Faça backup antes de atualizar. Substitua index.html e sw.js no GitHub. Faltas: dias normais anteriores a hoje sem entrada e saída geram -jornada. Atestado marcado na engrenagem não gera débito e exibe cruz. Feriados, trocas e folgas não geram falta automática.
