@@ -1,1 +1,1 @@
-V14: exporte backup; substitua index.html e sw.js no GitHub; teste antes de divulgar. Feriados nacionais automáticos, com ajuste manual por data.
+Meu Ponto V15: remover registros extras, Folga (Banco de horas) e Abonado. Faça backup antes de substituir index.html e sw.js no GitHub Pages. Não limpe dados do navegador.
