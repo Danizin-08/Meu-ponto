@@ -1,1 +1,1 @@
-V12: substitua index.html e sw.js. Exporte backup antes. Status diario exclusivo: normal, feriado, atestado, treinamento ou troca.
+Meu Ponto V13: substitua index.html e sw.js no GitHub. Exporte backup antes. Teste importação de 2/4/6 batidas e mosaico. Não limpe dados do navegador.
