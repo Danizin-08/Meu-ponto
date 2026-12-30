@@ -1,1 +1,1 @@
-Meu Ponto V13: substitua index.html e sw.js no GitHub. Exporte backup antes. Teste importação de 2/4/6 batidas e mosaico. Não limpe dados do navegador.
+V14: exporte backup; substitua index.html e sw.js no GitHub; teste antes de divulgar. Feriados nacionais automáticos, com ajuste manual por data.
